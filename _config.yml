@@ -10,7 +10,7 @@
 ############################
 
 # Para github pages
-url: "https://actividad2-1-3a.netlify.app"
+url: "http://actividad2-1-3b.s3-website-us-east-1.amazonaws.com"
 baseurl: ""
 # Name of website
 title: Blog de Pokemon
