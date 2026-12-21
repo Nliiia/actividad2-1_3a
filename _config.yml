@@ -10,8 +10,8 @@
 ############################
 
 # Para github pages
-url: "https://Nliiia.github.io"
-baseurl: "/actividad2-1_3a"
+url: "https://actividad2-1-3a.netlify.app"
+baseurl: ""
 # Name of website
 title: Blog de Pokemon
 
@@ -23,7 +23,7 @@ author: Natalia
 ###############################################
 
 navbar-links:
-  About Me: "Sobre Mi"
+  Sobre Mi: "aboutme"
   Resources:
     - Beautiful Jekyll: "https://beautifuljekyll.com"
     - Learn markdown: "https://www.markdowntutorial.com/"
@@ -258,7 +258,7 @@ date_format: "%B %-d, %Y"
 #################################################################################
 
 # Output options (more information on Jekyll's site)
-timezone: "Spain"
+timezone: "Europe/Madrid"
 markdown: kramdown
 highlighter: rouge
 permalink: /:year-:month-:day-:title/
